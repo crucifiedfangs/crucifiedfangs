@@ -10,7 +10,7 @@ $$
 $$
 
 $$
-{\color{lightteal}minor  ,   sys}
+{\color{turquoise}minor  ,   sys}
 $$
 
 $$
