@@ -17,4 +17,6 @@ $$
 {\color{babyblue} ' ' do you believe in love at first sight? ' '}
 $$
 
-![](https://media.discordapp.net/attachments/1336906483136331892/1577094458485383208/ezgif-49473f7d0ace6931.gif?ex=6b0f4f2b&is=6b0dfdab&hm=fda21522561016dddb4d8d83131eb4fb9dfc200812e471be6193fb0caecf59c7) 
+<p align="center">
+  <img src="https://media.discordapp.net/attachments/1336906483136331892/1577094458485383208/ezgif-49473f7d0ace6931.gif?ex=6b0f4f2b&is=6b0dfdab&hm=fda21522561016dddb4d8d83131eb4fb9dfc200812e471be6193fb0caecf59c7">
+</p>
