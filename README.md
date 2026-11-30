@@ -6,7 +6,7 @@
 
 
 $$
-{\color{blue}crucifix / kalico}
+{\color{teal}crucifix / kalico}
 $$
 
 $$
