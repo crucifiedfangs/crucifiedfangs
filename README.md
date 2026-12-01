@@ -10,5 +10,5 @@ $$
 $$
 
 $$
-{\color{turqiose}minor  ,   sys}
+{\color{turquoise}minor  ,   sys}
 $$
