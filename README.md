@@ -1,4 +1,4 @@
-$\color{lightyellow}[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=YOU+H4D+Y0UR+CHANCE,;4ND+Y0U+W4STED+1T.)](https://git.io/typing-svg)$
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=YOU+H4D+Y0UR+CHANCE,;4ND+Y0U+W4STED+1T.UI+Designer&color=#F5F5DC)](https://git.io/typing-svg)
 
 
 
