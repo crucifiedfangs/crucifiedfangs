@@ -24,14 +24,24 @@
  
  ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀
 
-⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ $\color{lightgoldenrodyellow}{fandom 󠀠 c+h 󠀠 always}$
+⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ $\color{lightgoldenrodyellow}{fandom 󠀠 c+h  󠀠 always}$
 
-⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ $\color{lightyellow}{we   block   freely}$
+⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ $\color{lightyellow}{we 󠀠 block 󠀠 freely}$
+
 
 ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ 
 ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ 
 ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ 
+ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ 
 
 
 
  <img align="left" src="https://media.discordapp.net/attachments/1336906483136331892/1578620761017421855/ezgif-8047fc77dd206ba2.gif?ex=6b14dca6&is=6b138b26&hm=5921591b36594a4339863f56d171aa2bc75400c334f7e351fdf3bcb52e87ec02">
+  ⠀ ⠀ ⠀ ⠀ ⠀ ⠀  ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ 
+ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ 
+ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀  ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ 
+  ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ 
+ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀    ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ 
+  ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ 
+    ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ 
+     ⠀ ⠀ ⠀ ⠀ ⠀ ⠀  ⠀ ⠀ ⠀ ⠀ ⠀ ⠀  ⠀ ⠀ ⠀ ⠀ ⠀ ⠀  ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ we sometimes use typing quirks , if you cant read them , please tell us to stop!!
