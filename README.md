@@ -1,4 +1,4 @@
-<img align="right" src="https://media.discordapp.net/attachments/1336906483136331892/1578620805569454232/Untitled880_20261204211246.png?ex=6b14dcb1&is=6b138b31&hm=dad80170588609c54c605b12fbfcd380087a78f9f1094edb185b0e9570297889&format=webp&quality=lossless&width=768&height=768">
+<img align="right" src="https://media.discordapp.net/attachments/1336906483136331892/1578624610243715152/Untitled880_20261204211246.png?ex=6b14e03c&is=6b138ebc&hm=b6e50a238b47a87eba6c1c48adc6ad7c0f366cd65f0b948bc86abace55a8ae66&format=webp&quality=lossless&width=614&height=1024">
 
 
 
