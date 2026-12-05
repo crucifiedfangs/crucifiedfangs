@@ -8,11 +8,11 @@
 
  ⠀ ⠀ ⠀ 
 
-⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀  ⠀ ⠀ ⠀ $\color{lime}{griefer 󠀠/ 󠀠 crucifix}$
+$\color{lime}{griefer 󠀠/ 󠀠 crucifix}$
  
-⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀  ⠀ ⠀ ⠀ $\color{lawngreen}{sys 󠀠, 󠀠 minor}$
+$\color{lawngreen}{sys 󠀠, 󠀠 minor}$
 
-⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ $\color{palegreen}{it 󠀠, 󠀠apple 󠀠, 󠀠bug}$
+$\color{palegreen}{it 󠀠, 󠀠apple 󠀠, 󠀠bug}$
 ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ 
  ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀
 <img align="left" src="https://media.discordapp.net/attachments/1336906483136331892/1578620762032447509/ezgif-8a32d5f92f97320c.gif?ex=6b14dca7&is=6b138b27&hm=bb97f2ddcf4228cebe3bc1e6f830236772158f1549005194b6022da568156db6"> ⠀ ⠀ ⠀ ⠀ ⠀
