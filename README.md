@@ -3,10 +3,10 @@
 
 
 ⠀ <img align="left" src="https://media.discordapp.net/attachments/1336906483136331892/1578620761403556000/ezgif-8935a2258b5e61bb.gif?ex=6b14dca6&is=6b138b26&hm=4307cec11aa02bf14fabcb2a160fee762c48d9500e514bdf3be5deac15b3b3dd">
-
+⠀ ⠀ ⠀ ⠀ ⠀ ⠀ 
  ⠀ ⠀ ⠀ 
-
- ⠀ ⠀ ⠀ 
+⠀ ⠀ ⠀ ⠀ ⠀ ⠀ 
+ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ 
 
 $\color{lime}{griefer 󠀠/ 󠀠 crucifix}$
  
