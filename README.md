@@ -1,4 +1,4 @@
-![](https://media.discordapp.net/attachments/1336906483136331892/1577895652023861328/Untitled878_20261202214716.png?ex=6b123957&is=6b10e7d7&hm=3b14077d5db5ccdf27533fd29798330d9e0eec9987134df76aab9caec5e46476&format=webp&quality=lossless&width=768&height=768)
+<img align="right" src="https://media.discordapp.net/attachments/1336906483136331892/1578620805569454232/Untitled880_20261204211246.png?ex=6b14dcb1&is=6b138b31&hm=dad80170588609c54c605b12fbfcd380087a78f9f1094edb185b0e9570297889&format=webp&quality=lossless&width=768&height=768">
 
 
 $$ 
